@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "runsegue"
+version = "0.1.0"
+description = "Runsegue — optional CLI follow-ups for agent workflows"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Antonio Trento" }]
+keywords = ["cli", "ai-agents", "feedback", "runsegue"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://runsegue.github.io"
+Repository = "https://github.com/Runsegue/Runsegue"
+Documentation = "https://github.com/Runsegue/Runsegue/blob/main/docs/COME-FUNZIONA.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
